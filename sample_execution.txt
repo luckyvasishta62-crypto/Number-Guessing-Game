@@ -1,0 +1,130 @@
+====================================
+       NUMBER GUESSING GAME
+====================================
+
+I have selected a number between 1 and 100.
+Can you guess it?
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): Too Low! Try a higher number.
+
+Enter your guess (1-100): 
+Correct! You guessed the number.
+Number of attempts: 59
+Your score: 42 / 100
+
+Would you like to play again? (y/n): Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: Please enter y or n: 
+Thanks for playing! Goodbye.
